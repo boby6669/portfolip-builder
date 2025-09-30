@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-roboto {
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .font-poppins {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  
+  .label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+  }
+
+  /* Color themes */
+  .theme-blue { @apply text-blue-600; }
+  .theme-green { @apply text-green-600; }
+  .theme-purple { @apply text-purple-600; }
+  .theme-red { @apply text-red-600; }
+  .theme-indigo { @apply text-indigo-600; }
+  .theme-pink { @apply text-pink-600; }
+
+  /* Mobile and touch improvements */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Better touch targets */
+  @media (max-width: 640px) {
+    button, input, select, textarea {
+      min-height: 44px;
+    }
+    
+    .btn-primary, .btn-secondary {
+      @apply px-6 py-3 text-base;
+    }
+  }
+
+  /* Hamburger menu styles */
+  .hamburger-btn {
+    @media (max-width: 1023px) {
+      display: block !important;
+    }
+    @media (min-width: 1024px) {
+      display: none !important;
+    }
+  }
+
+  /* Hide horizontal scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Print styles */
+  @media print {
+    body { print-color-adjust: exact; }
+    .print\\:shadow-none { box-shadow: none !important; }
+    .print\\:m-0 { margin: 0 !important; }
+    .print\\:hidden { display: none !important; }
+  }
+}
